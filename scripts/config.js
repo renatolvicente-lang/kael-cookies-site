@@ -2,5 +2,5 @@
 window.KAEL_CONFIG = {
   whatsapp: "5547999900351", // Número inválido de exemplo: 55 + DDD + telefone.
   instagram: "https://instagram.com/@Kael_cookies",
-  email: "seuemail@exemplo.com"
+  email: "Mikaelmarimon@gmail.com"
 };
