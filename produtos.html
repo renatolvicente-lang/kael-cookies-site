@@ -1,32 +1,82 @@
 <!doctype html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Conheça o cardápio de cookies artesanais da Kael Cookies.">
   <title>Cardápio | Kael Cookies</title>
-  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/renatolvicente-lang/Spec-Kael_cookies/main/image-4.png">
+  <link rel="icon" type="image/png"
+    href="https://raw.githubusercontent.com/renatolvicente-lang/Spec-Kael_cookies/main/image-4.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+    rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/css/style.css" rel="stylesheet">
 </head>
+
 <body>
   <nav class="navbar navbar-expand-lg navbar-kael sticky-top">
     <div class="container">
-      <a class="navbar-brand brand" href="index.html"><span class="brand-mark">K</span> kael<span>cookies</span></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
-      <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3"><li class="nav-item"><a class="nav-link" href="index.html">Início</a></li><li class="nav-item"><a class="nav-link active" href="produtos.html">Cardápio</a></li><li class="nav-item"><button class="btn btn-outline-coffee btn-sm" data-bs-toggle="modal" data-bs-target="#contactModal">Fale com a gente</button></li></ul></div>
+      <a class="navbar-brand brand" href="index.html"><img src="assets/images/1.webp" alt="logo" class="logo_kc"> kael<span>cookies</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link active" href="produtos.html">Cardápio</a></li>
+          <li class="nav-item"><button class="btn btn-outline-coffee btn-sm" data-bs-toggle="modal"
+              data-bs-target="#contactModal">Fale com a gente</button></li>
+        </ul>
+      </div>
     </div>
   </nav>
   <main>
-    <section class="catalog-hero"><div class="container text-center"><span class="eyebrow">Feito para sua próxima pausa</span><h1>Nosso <em>cardápio.</em></h1><p>Escolha seu sabor favorito e peça diretamente pelo WhatsApp.</p></div></section>
-    <section class="section-space catalog-section"><div class="container"><div class="catalog-toolbar"><div><span class="eyebrow">Todos os sabores</span><h2>Qual vai ser o de hoje?</h2></div><span class="catalog-count" id="productCount"></span></div><div class="row g-4" id="allProducts"></div></div></section>
+    <section class="catalog-hero">
+      <div class="container text-center"><span class="eyebrow">Feito para sua próxima pausa</span>
+        <h1>Nosso <em>cardápio.</em></h1>
+        <p>Escolha seu sabor favorito e peça diretamente pelo WhatsApp.</p>
+      </div>
+    </section>
+    <section class="section-space catalog-section">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div><span class="eyebrow">Todos os sabores</span>
+            <h2>Qual vai ser o de hoje?</h2>
+          </div><span class="catalog-count" id="productCount"></span>
+        </div>
+        <div class="row g-4" id="allProducts"></div>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3"><a class="brand footer-brand" href="index.html"><span class="brand-mark">K</span> kael<span>cookies</span></a><span>Feito com carinho. © <span id="currentYear"></span> Kael Cookies.</span><button class="footer-contact" data-bs-toggle="modal" data-bs-target="#contactModal">Entre em contato</button></div></footer>
-  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content contact-modal"><div class="modal-header border-0"><div><span class="eyebrow">Estamos por aqui</span><h2 class="modal-title" id="contactModalLabel">Vamos conversar?</h2></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button></div><div class="modal-body"><p>Atualize os contatos no arquivo <code>scripts/config.js</code> antes de publicar.</p><div id="contactLinks" class="contact-links"></div></div></div></div></div>
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3"><a
+        class="brand footer-brand" href="index.html"><span class="brand-mark">K</span>
+        kael<span>cookies</span></a><span>Feito com carinho. © <span id="currentYear"></span> Kael
+        Cookies.</span><button class="footer-contact" data-bs-toggle="modal" data-bs-target="#contactModal">Entre em
+        contato</button></div>
+  </footer>
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content contact-modal">
+        <div class="modal-header border-0">
+          <div><span class="eyebrow">Estamos por aqui</span>
+            <h2 class="modal-title" id="contactModalLabel">Vamos conversar?</h2>
+          </div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <p>Atualize os contatos no arquivo <code>scripts/config.js</code> antes de publicar.</p>
+          <div id="contactLinks" class="contact-links"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="scripts/config.js"></script><script src="scripts/products.js"></script><script src="scripts/main.js"></script>
+  <script src="scripts/config.js"></script>
+  <script src="scripts/products.js"></script>
+  <script src="scripts/main.js"></script>
 </body>
+
 </html>
