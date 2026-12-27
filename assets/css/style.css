@@ -32,6 +32,7 @@ a {
     width: 100px;
 }
 .navbar-kael {
+    border-radius:  0px 0px 20px 20px;
     background: #fffdf9f5;
     border-bottom: 1px solid #4b2e2214;
     backdrop-filter: blur(12px);
